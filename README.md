@@ -18,8 +18,8 @@ Focused on building a career in cybersecurity, cloud infrastructure, and secure 
 
 - 🎓 Pursuing a B.S. in Information Technology – Systems & Cybersecurity
 - 🏫 Georgia Gwinnett College
-- 📅 Expected graduation: Summer 2027
-- 🛡️ CompTIA Security+ certified since November 30, 2026
+- 📅 Expected graduation: Spring 2027
+- 🛡️ CompTIA Security+ certified since November 2026
 - 📍 Based in the Atlanta metropolitan area
 - 🔐 Interested in security operations, threat detection, cloud security, networking, and IT infrastructure
 - 💻 Developing practical skills through cybersecurity labs and technical projects
